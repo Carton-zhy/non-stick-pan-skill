@@ -16,8 +16,8 @@ It is a pun on the Chinese word for **non-stick pan**. The point is not to dodge
 ## Quick start
 
 ```bash
-git clone https://github.com/Carton-zhy/non-stick-pan.git
-cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
+git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
+cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
 ```
 
 Then give the agent a vague instruction, for example:

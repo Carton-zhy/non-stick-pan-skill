@@ -48,14 +48,14 @@
 ZCode：
 
 ```bash
-git clone https://github.com/Carton-zhy/non-stick-pan.git
-cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
+git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
+cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
 ```
 
 通用 agent（把 skill 放进它的 skills 目录即可）：
 
 ```bash
-cp -r non-stick-pan <your-agent>/skills/non-stick-pan
+cp -r non-stick-pan-skill <your-agent>/skills/non-stick-pan
 ```
 
 仓库根目录就是 skill 目录，`SKILL.md` 在最外层。
@@ -124,7 +124,7 @@ C. 先不做：本周只出 1 页方案（1 天 / 0 风险 / 最坏：本周没�
 ## 目录结构
 
 ```
-non-stick-pan/
+non-stick-pan-skill/
 ├── SKILL.md              # 主协议，agent 读这个
 ├── README.md             # 本文件
 ├── README_EN.md          # English summary

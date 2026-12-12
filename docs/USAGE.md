@@ -9,8 +9,8 @@
 ### ZCode
 
 ```bash
-git clone https://github.com/Carton-zhy/non-stick-pan.git
-cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
+git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
+cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
 ```
 
 装完重启 ZCode 或重新加载会话。技能列表里会出现 `non-stick-pan`，描述以"不粘锅"开头。
@@ -20,7 +20,7 @@ cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
 把仓库根目录复制到它的 skills 目录：
 
 ```bash
-cp -r non-stick-pan <agent>/skills/non-stick-pan
+cp -r non-stick-pan-skill <agent>/skills/non-stick-pan
 ```
 
 只要这个 agent 会读 `SKILL.md`，就能用。
