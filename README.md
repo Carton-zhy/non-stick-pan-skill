@@ -4,11 +4,18 @@
 
 一个给 AI agent 用的**双向澄清** skill：把模糊指令、外行上级、会上甩锅，或"用户自己不懂行、AI 一股脑做完"的情况，变成可决策的选择题、可验证的切片和可追溯的书面记录。
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](#)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-Compatible-blueviolet)](#)
+[![Download .skill](https://img.shields.io/badge/Download-.skill-blue)](https://github.com/Carton-zhy/non-stick-pan-skill/blob/main/dist/non-stick-pan.skill)
 
 ---
+
+## 直接下载
+
+- **`.skill` 包**：[non-stick-pan.skill](https://github.com/Carton-zhy/non-stick-pan-skill/blob/main/dist/non-stick-pan.skill) — 点开页面右上角 **Download**；支持 `.skill` 的客户端直接导入，其他客户端改后缀为 `.zip` 解压，把 `non-stick-pan/` 放进 skills 目录。
+- **命令行安装**：`npx skills add Carton-zhy/non-stick-pan-skill`（如果你的客户端支持 skills CLI）
+- **整个仓库**：Code → Download ZIP
 
 ## 为什么叫"不粘锅"
 

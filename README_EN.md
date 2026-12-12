@@ -2,6 +2,15 @@
 
 > Decisions stick to the person who owns them; blame doesn't stick to you.
 
+[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](#)
+[![Download .skill](https://img.shields.io/badge/Download-.skill-blue)](https://github.com/Carton-zhy/non-stick-pan-skill/blob/main/dist/non-stick-pan.skill)
+
+## Download
+
+- **`.skill` package:** [non-stick-pan.skill](https://github.com/Carton-zhy/non-stick-pan-skill/blob/main/dist/non-stick-pan.skill) — open the page and click **Download**.
+- **CLI:** `npx skills add Carton-zhy/non-stick-pan-skill`
+- **Whole repo:** Code → Download ZIP
+
 A two-way clarification skill for AI agents. It handles both directions of a vague-instruction relationship:
 
 - **Direction A (upward):** you are the expert; your boss is not, gives vague instructions, and blames people in meetings. The skill turns ambiguity into option cards with cost, worst case, reversibility, a recommendation, a default, and a deadline — plus a written confirmation.
