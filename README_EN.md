@@ -20,6 +20,8 @@ git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
 cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
 ```
 
+Or download the packaged [dist/non-stick-pan.skill](dist/non-stick-pan.skill) (or the Release asset). A `.skill` file is a ZIP with `non-stick-pan/SKILL.md` at the top level; import it directly, or rename it to `.zip`, extract, and copy `non-stick-pan/` into your skills directory.
+
 Then give the agent a vague instruction, for example:
 
 ```
@@ -38,6 +40,7 @@ references/downward.md direction B playbook
 references/phrasebook.md   scripts, email/IM templates, refusal templates
 docs/USAGE.md         detailed usage (Chinese)
 docs/DESIGN.md        design notes and evaluation evidence (Chinese)
+dist/non-stick-pan.skill   packaged .skill file
 test-prompts.json     A/B: 4 dev + 4 holdout each
 ```
 

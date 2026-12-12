@@ -60,6 +60,8 @@ cp -r non-stick-pan-skill <your-agent>/skills/non-stick-pan
 
 仓库根目录就是 skill 目录，`SKILL.md` 在最外层。
 
+也可以不 clone，直接下载打包版：[dist/non-stick-pan.skill](dist/non-stick-pan.skill)（或 Release 附件）。`.skill` 本质是 ZIP，顶层是 `non-stick-pan/`；支持 `.skill` 的客户端直接导入，其他客户端把后缀改成 `.zip` 解压后放进 skills 目录。
+
 ### 2. 触发
 
 你不需要写出完整需求，也不需要背协议。出现下面任意一句，它就应该进入对应方向：
@@ -137,6 +139,8 @@ non-stick-pan-skill/
 ├── docs/
 │   ├── USAGE.md          # 详细使用教程
 │   └── DESIGN.md         # 设计注释与验证记录
+├── dist/
+│   └── non-stick-pan.skill  # 打包版，可直接导入
 └── test-prompts.json     # A/B 各 4 条开发集 + 4 条留出集
 ```
 

@@ -25,6 +25,10 @@ cp -r non-stick-pan-skill <agent>/skills/non-stick-pan
 
 只要这个 agent 会读 `SKILL.md`，就能用。
 
+### 用 .skill 安装
+
+下载 [dist/non-stick-pan.skill](../dist/non-stick-pan.skill)（或 Release 附件）。支持 `.skill` 的客户端直接导入；其他客户端把后缀改成 `.zip` 解压，把 `non-stick-pan/` 放进 skills 目录。
+
 ### 不装 skill 的通用聊天窗口
 
 把 `SKILL.md` 的内容贴进对话，或至少贴"方向 B"那一节。这是手动挡，能用，但每次都要贴。
