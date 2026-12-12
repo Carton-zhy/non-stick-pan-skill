@@ -35,6 +35,8 @@
 | **A 向上澄清** | 懂行的执行者，面对外行上级 | 军师 | 可发给上级的选项卡、话术、会议纪要 |
 | **B 向下带路** | 不懂行的委托人，AI 是执行者 | 带路的下属 | 10 行地图、1-2 个结果层问题、最小切片、决策日志 |
 
+方向 A 的完整打法见 [references/upward.md](references/upward.md)，方向 B 见 [references/downward.md](references/downward.md)。
+
 方向 A 的核心是**逼出决定**：每个模糊点变成 2-3 个选项，写清成本、最坏结果、可逆性，给建议、默认项和截止时间。
 
 方向 B 的核心是**打开黑箱**：先给地图再动工，只问你 1-2 个结果层问题，先做 1-3 天能点开验证的切片，每次交付三行——做了什么、没做什么、风险与下一步。
@@ -46,14 +48,14 @@
 ZCode：
 
 ```bash
-git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
-cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
+git clone https://github.com/Carton-zhy/non-stick-pan.git
+cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
 ```
 
 通用 agent（把 skill 放进它的 skills 目录即可）：
 
 ```bash
-cp -r non-stick-pan-skill <your-agent>/skills/non-stick-pan
+cp -r non-stick-pan <your-agent>/skills/non-stick-pan
 ```
 
 仓库根目录就是 skill 目录，`SKILL.md` 在最外层。
@@ -129,18 +131,21 @@ non-stick-pan/
 ├── LICENSE               # MIT
 ├── .gitignore
 ├── references/
+│   ├── upward.md         # 方向 A 完整手册
+│   ├── downward.md       # 方向 B 完整手册
 │   └── phrasebook.md     # 话术库、邮件/IM 模板、拒绝违规指令模板
 ├── docs/
 │   ├── USAGE.md          # 详细使用教程
 │   └── DESIGN.md         # 设计注释与验证记录
-└── test-prompts.json     # 4 条开发集 + 4 条留出集
+└── test-prompts.json     # A/B 各 4 条开发集 + 4 条留出集
 ```
 
 ## 验证
 
-- **E0 体检**：0 错误、0 警告、0 提示；正文 351 行。
+- **E0 体检**：0 错误、0 警告、0 提示；正文 264 行。
 - **E1 独立读评**：初评 77.9/100（"小修后用"），5 个问题已修并复核闭环。
 - **E2 盲评**：三份对话（裸跑 / 旧版 / 新版）由独立评委打分，新版 **69/80**，裸跑 61/80，旧版 59/80；总体可用性 9 vs 8 vs 7，透明度 9 vs 6 vs 9。新版第一，但对裸跑是**小差距**——裸模型本来就不弱，skill 的增益是"更透明、更可逆、更有记录"，不是"更聪明"。
+- **证据分布**：方向 B 已跑过 E2；方向 A 目前只有 E1 读评，E2 待补。不要把两边的成熟度说成一样。
 - **E3 真机**：未做。真正的验证是你下一次给它一个模糊任务，看它有没有给地图、切片和三行交付。
 
 > 分数有评委噪音（达尔文 rubric 自己标注 ±8），不要当成精确值。E2 是模拟对话，不是真实职场。

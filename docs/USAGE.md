@@ -2,13 +2,15 @@
 
 主协议见 [SKILL.md](../SKILL.md)。这份教程只讲"怎么用、怎么判断它有没有生效、翻车了怎么办"。
 
+方向 A 的完整手册：[references/upward.md](../references/upward.md)；方向 B：[references/downward.md](../references/downward.md)。
+
 ## 一、安装
 
 ### ZCode
 
 ```bash
-git clone https://github.com/Carton-zhy/non-stick-pan-skill.git
-cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
+git clone https://github.com/Carton-zhy/non-stick-pan.git
+cp -r non-stick-pan ~/.zcode/skills/non-stick-pan
 ```
 
 装完重启 ZCode 或重新加载会话。技能列表里会出现 `non-stick-pan`，描述以"不粘锅"开头。
@@ -18,7 +20,7 @@ cp -r non-stick-pan-skill ~/.zcode/skills/non-stick-pan
 把仓库根目录复制到它的 skills 目录：
 
 ```bash
-cp -r non-stick-pan-skill <agent>/skills/non-stick-pan
+cp -r non-stick-pan <agent>/skills/non-stick-pan
 ```
 
 只要这个 agent 会读 `SKILL.md`，就能用。
@@ -185,11 +187,13 @@ cp -r non-stick-pan-skill <agent>/skills/non-stick-pan
 ## 七、自定义
 
 - **改话术**：编辑 `../references/phrasebook.md`，加你所在行业的例子。
-- **加测试**：编辑 `../test-prompts.json`，按 `id/split/source/prompt/checks` 格式加。
+- **改方向 A 打法**：编辑 `../references/upward.md`。
+- **改方向 B 打法**：编辑 `../references/downward.md`。
+- **加测试**：编辑 `../test-prompts.json`，按 `id/direction/split/source/prompt/checks` 格式加；`direction` 填 `A` 或 `B`。
 - **体检**：用达尔文 skill 的脚本：
 
 ```bash
 python3 ~/.zcode/skills/darwin-skill/scripts/darwin.py check ~/.zcode/skills/non-stick-pan
 ```
 
-- **跑 E2**：按 `../test-prompts.json` 的 dev 集，一条带 skill、一条裸跑，让独立评委盲评。别自己改自己评。
+- **跑 E2**：按 `../test-prompts.json` 里对应 `direction` 的 dev 集，一条带 skill、一条裸跑，让独立评委盲评。别自己改自己评。
