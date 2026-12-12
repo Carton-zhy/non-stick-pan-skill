@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.last-update-check
+e2-clarity/
+node_modules/
+__pycache__/
+.venv/
